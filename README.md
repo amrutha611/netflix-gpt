@@ -19,8 +19,11 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
-
--create raect app
+ # Netflix GPT 
+    -create raect app
+    -Header
+    -Login Form
+    -Sigm up form
 
 
 # features
